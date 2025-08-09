@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+
+        textar{
+
+            border:1px solid black;
+            margin-bottom: 10px;
+        }
+
+        .counter{
+            font-size:18px;
+        }
+
+
+    </style>
+    <h2>live word and character counter </h2>
+    <textarea id="maintext"  placeholder="start typing here....."></textarea>
+    <div class="counter">
+        character :<span id="maincharcount"></span>
+    </div>
+
+
+    <script>
+        document.getElementById("mainText").addEventListener("input",()=>{
+                const text = this.value;
+                document.getElementById("maincharcount").innerText=text.length
+
+                const trimed=text
+        })
+
+                
+                </script>
+    
+
+
+  
+
+</body>
+</html>

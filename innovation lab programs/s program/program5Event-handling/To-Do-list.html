@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>My To-Do-list</h2>
+    <input type="text" id="taskinput" placeholder="Enter a new task">
+    <button onclick="addTask">Add Task</button>
+
+    <ul id="tasklist"></ul>
+
+    <script>
+        function addTask(){
+            const tasktask = document.getElementById("taskinput").value.trim()
+            if(tasktask==="")return;
+
+            const li = document.getElementById("li");
+            li.textContent = tasktext;
+
+            li.addEventListener('click',function(){
+                li.classList.toggle("completed");
+
+            });
+            const removebtn = document.createElement("button");
+            removebtn.textContent = "Remove";
+            removebtn.classname = "remove";
+            removebtn.addEventListener('click',function(e){
+                e.stopPropagtion();
+                li,remove();
+            });
+
+            li.appendChild(removebtn)
+            document.getElementById("tasklist").appendChild(li);
+            document.getElementById("taskinput").value="";
+
+
+        }        
+    
+        </script>
+     </body>
+</html>  
